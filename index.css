@@ -1,0 +1,86 @@
+.header{
+    display: flex ;
+    justify-content:space-between;
+    border: solid olive;
+    padding: 0.5px;
+    border-radius: 10px;
+}
+
+.logo{
+    width: 100px;
+    margin-right: 600px;
+}
+
+.nav-items{
+    font-size: 20px;
+    margin-right: 10px;
+}
+
+.nav-items > ul{
+
+display: flex;
+list-style-type: none;
+}
+
+.nav-items > ul > li{
+padding: 20px;
+}
+
+.res-container{
+    display:flex ;
+    flex-wrap: wrap;
+    margin-left: 25px;
+}
+
+.res-card{
+    margin: 5px;
+    width: 190px;
+    height: 350px;
+    border-radius: 10px;
+    text-align: center;
+    align-items: center;
+    
+}
+
+.res-card:hover{
+    border: 2px solid rgb(115, 115, 1);
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.res-logo{
+    width: 40%;
+    
+}
+
+.filter-btn{
+    margin: 2px;
+    cursor: pointer;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+}
+
+.shimmer-container{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.shimmer-card{
+    margin: 5px;
+    width: 190px;
+    height: 350px;
+    border-radius: 10px;
+    text-align: center;
+    background-color: #f0f0f0;
+}
+
+.footer{
+    height: 50px;
+    border: solid olive;
+    border-radius: 10px;
+}
+
+.login{
+    padding: 10px 15px;
+    cursor: pointer;
+}
